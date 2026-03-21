@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 안녕하세요, 박채원입니다!
 
-<!--
-**minimini2091/minimini2091** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 데이터 기반 마케팅에 관심이 있습니다.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Excel / Python / R / GA4
+- 데이터 분석
+- 퍼널 관리
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Projects
+- 배달앱 분석 프로젝트 👉 
+
+
+## 📫 Contact
+- Email: minimini2091@naver.com
