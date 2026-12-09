@@ -8,7 +8,7 @@
 - 퍼널 관리
 
 ## 📁 Projects
-- 배달앱 분석 프로젝트 👉 https://github.com/minimini2091/Delivery-analysis.git
+- 배달앱 분석 프로젝트 👉 https://github.com/soon2voo/Delivery-analysis.git
 
 
 ## 📫 Contact
